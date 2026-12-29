@@ -1,71 +1,71 @@
-# 📱 Panduan Umum Aplikasi — Habition Life
+# 📱 General App Guide — Habition Life
 
-Selamat datang di **Habition Life**, aplikasi pendamping harian untuk membantu Anda membangun kebiasaan baik (*habits*), merencanakan dan memvisualisasikan impian (*dreams*), mengelola keuangan pribadi (*finance*), serta melakukan refleksi diri secara berkala (*life review*).
-
----
-
-## 1. Tentang Habition Life
-
-**Habition Life** menyatukan 5 pilar utama keseimbangan hidup ke dalam satu aplikasi yang sederhana dan mudah digunakan:
-
-- **Roda Kehidupan (*Wheel of Life*)**: Membantu Anda melihat keseimbangan aktivitas di 8 area kehidupan, yaitu Kesehatan, Ibadah, Olahraga, Pekerjaan, Sosial, Meditasi, Membaca, dan Keuangan.
-- **Pelacak Kebiasaan (*Habit Tracker*)**: Membangun rutinitas harian yang konsisten melalui pencatatan harian, pengingat waktu, dan penghitung *streak* (hari beruntun).
-- **Impian & Visualisasi Terbimbing (*Dreams & Guided Visualization*)**: Menyimpan target impian beserta gambar inspiratif dan melatih fokus melalui sesi visualisasi terbimbing serta jurnal refleksi.
-- **Manajemen Keuangan (*Smart Financial Planning*)**: Mencatat pemasukan dan pengeluaran harian, memantau arus kas, serta menyusun rencana anggaran bulanan.
-- **Evaluasi Berkala (*Periodic Life Review*)**: Menampilkan ringkasan perkembangan hidup secara mingguan, bulanan, dan tahunan.
+Welcome to **Habition Life**, a daily companion app designed to help you build good habits, plan and visualize your dreams, manage personal finances, and reflect on your life periodically.
 
 ---
 
-## 2. Navigasi Utama
+## 1. About Habition Life
 
-Aplikasi ini memiliki **5 menu utama** di bagian bawah layar:
+**Habition Life** brings 5 core pillars of life balance together into one simple, easy-to-use application:
 
-1. **Home (Beranda)**: Menampilkan ringkasan progres hari ini, tombol tambah cepat, dan status Roda Kehidupan.
-2. **Habits (Kebiasaan)**: Daftar kebiasaan aktif, status penyelesaian harian, dan riwayat *streak*.
-3. **Dreams (Impian)**: Kumpulan papan visi impian, target pencapaian, dan sesi visualisasi terbimbing.
-4. **Finance (Keuangan)**: Ringkasan saldo, catatan transaksi harian, dan perencanaan anggaran bulanan.
-5. **Review (Evaluasi)**: Laporan performa berkala dan skor keseimbangan hidup Anda.
-
-Di bagian atas beranda juga tersedia akses menuju **Notifikasi** (pengingat kebiasaan) dan **Profil & Pengaturan**.
+- **Wheel of Life**: Helps you see how balanced your activities are across 8 life areas: Health, Worship, Sports, Work, Social, Meditation, Reading, and Finance.
+- **Habit Tracker**: Builds consistent daily routines through daily check-ins, timed reminders, and streak tracking.
+- **Dreams & Guided Visualization**: Stores your life goals with inspirational images and helps you stay focused through guided visualization sessions and reflection notes.
+- **Smart Financial Planning**: Tracks daily income and expenses, monitors cash flow, and helps you plan monthly budgets.
+- **Periodic Life Review**: Displays weekly, monthly, and yearly summaries of your personal growth.
 
 ---
 
-## 3. Ringkasan Fitur Aplikasi
+## 2. Main Navigation
 
-### 3.1 Beranda & Roda Kehidupan
-Menampilkan sapaan harian, persentase kebiasaan yang telah diselesaikan hari ini, daftar kebiasaan yang perlu dikerjakan, serta pintasan cepat untuk menambah catatan, kebiasaan, transaksi, atau impian baru.
+The app features **5 main tabs** at the bottom of the screen:
 
-### 3.2 Pelacak Kebiasaan (*Habits & Streaks*)
-Anda dapat membuat kebiasaan baru sesuai kategori, mengatur jam pengingat, menandai kebiasaan sebagai selesai atau dilewati, serta memantau jumlah hari beruntun (*streak*) untuk menjaga motivasi.
+1. **Home**: Shows your daily progress summary, quick-add shortcuts, and Wheel of Life overview.
+2. **Habits**: Lists your active habits, daily completion status, and streak history.
+3. **Dreams**: Displays your dream vision board, target milestones, and guided visualization sessions.
+4. **Finance**: Provides your balance overview, daily transaction history, and monthly budget planner.
+5. **Review**: Presents periodic performance reports and your overall Life Score.
 
-### 3.3 Impian & Visualisasi Terbimbing
-Anda dapat menyimpan daftar impian lengkap dengan foto inspiratif dan target waktu, menghubungkannya dengan kebiasaan harian yang relevan, serta menjalankan sesi visualisasi terbimbing dengan pengatur waktu, suara latar yang menenangkan, dan catatan refleksi setelah sesi berakhir.
-
-### 3.4 Keuangan & Perencanaan Anggaran
-Membantu Anda mencatat setiap pemasukan dan pengeluaran harian, menyembunyikan nominal saldo saat berada di tempat umum, serta memilih metode pembagian anggaran bulanan (seperti aturan 50/30/20, 60/30/10, 80/20, Zero-Based Budgeting, atau pengaturan persentase sesuai kebutuhan).
-
-### 3.5 Evaluasi & Refleksi Berkala
-Menyajikan rangkuman pencapaian dari kebiasaan, impian, keuangan, dan catatan dalam rentang waktu mingguan, bulanan, maupun tahunan agar Anda dapat melihat area kehidupan mana yang sudah berkembang dan mana yang perlu ditingkatkan.
-
-### 3.6 Catatan Cepat (*Quick Notes*)
-Tempat sederhana untuk menyimpan ide, daftar tugas singkat, atau catatan harian kapan saja.
-
-### 3.7 Pengingat & Widget Layar Utama
-- **Pengingat Lokal**: Mengirimkan notifikasi sesuai jadwal kebiasaan yang Anda atur.
-- **Widget Layar Utama**: Memudahkan Anda melihat *streak* kebiasaan dan ringkasan arus kas langsung dari layar utama ponsel tanpa harus membuka aplikasi.
-
-### 3.8 Profil, Keamanan & Cadangan Data
-Melalui menu Profil, Anda dapat masuk menggunakan akun Google, mengaktifkan **kunci aplikasi biometrik** (sidik jari atau pemindai wajah), memilih tema tampilan terang atau gelap, serta mencadangkan dan memulihkan data pribadi Anda kapan saja.
+From the top of the Home screen, you can also access **Notifications** (habit reminders) and **Profile & Settings**.
 
 ---
 
-## 4. Tips Memulai
+## 3. Feature Overview
 
-1. **Mulai dari langkah kecil**: Pilih 2–3 kebiasaan sederhana terlebih dahulu untuk membangun konsistensi.
-2. **Hubungkan kebiasaan dengan impian**: Kaitkan kebiasaan harian Anda dengan target impian yang ingin dicapai.
-3. **Lakukan evaluasi rutin**: Gunakan tab *Review* setiap akhir pekan atau akhir bulan untuk meninjau progres Anda.
-4. **Cadangkan data secara berkala**: Simpan cadangan data Anda melalui menu Profil untuk menjaga keamanan catatan pribadi.
+### 3.1 Home Dashboard & Wheel of Life
+Displays a daily greeting, the percentage of habits completed today, your scheduled habits for the day, and quick shortcuts to add a new note, habit, transaction, or dream.
+
+### 3.2 Habit Tracker & Streaks
+Create habits by category, set reminder times, mark habits as completed or skipped, and track your consecutive day streaks to stay motivated.
+
+### 3.3 Dreams & Guided Visualization
+Save your dreams with inspirational photos and target dates, connect them to relevant daily habits, and run guided visualization sessions with a countdown timer, ambient background audio, and post-session reflection notes.
+
+### 3.4 Finance & Budgeting
+Record every income and expense transaction, hide your balance in public using the visibility toggle, and choose a monthly budgeting method (such as 50/30/20, 60/30/10, 80/20, Zero-Based Budgeting, or custom percentages).
+
+### 3.5 Periodic Review & Reflections
+Summarizes your achievements across habits, dreams, finances, and notes over weekly, monthly, or yearly periods so you can see which areas are thriving and which need more attention.
+
+### 3.6 Quick Notes
+A simple space to jot down ideas, short to-do lists, or daily thoughts anytime.
+
+### 3.7 Reminders & Home Screen Widgets
+- **Local Reminders**: Sends notifications at the habit times you schedule.
+- **Home Screen Widgets**: Lets you view your habit streaks and financial cash flow directly from your phone's home screen.
+
+### 3.8 Profile, Security & Backup
+From the Profile menu, you can sign in with Google, enable **biometric app lock** (fingerprint or face unlock), switch between light and dark themes, and back up or restore your personal data anytime.
 
 ---
 
-*Hak Cipta © 2026 Habition Life. Seluruh hak cipta dilindungi undang-undang.*
+## 4. Tips for Getting Started
+
+1. **Start small**: Begin with 2–3 simple habits to build daily momentum.
+2. **Connect habits to dreams**: Link your daily habits to the dreams you want to achieve.
+3. **Review regularly**: Check the Review tab at the end of each week or month to reflect on your progress.
+4. **Back up your data**: Use the backup feature in Profile periodically to keep your personal records safe.
+
+---
+
+*Copyright © 2026 Habition Life. All rights reserved.*
