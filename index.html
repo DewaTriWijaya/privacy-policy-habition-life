@@ -1,51 +1,600 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Kebijakan Privasi resmi untuk aplikasi Android Habition Life — pengelola kebiasaan, impian, keuangan, catatan, dan evaluasi hidup.">
+  <title>Kebijakan Privasi — Habition Life</title>
+  <style>
+    :root {
+      --bg-page-light: #f8fafc;
+      --bg-page-dark: #0b1120;
+      --bg-surface-light: #ffffff;
+      --bg-surface-dark: #111827;
+      --bg-subtle-light: #f1f5f9;
+      --bg-subtle-dark: #1e293b;
+
+      --text-primary-light: #0f172a;
+      --text-primary-dark: #f1f5f9;
+      --text-secondary-light: #475569;
+      --text-secondary-dark: #cbd5e1;
+
+      --border-light: #e2e8f0;
+      --border-dark: #334155;
+
+      --accent-light: #0f766e;
+      --accent-dark: #2dd4bf;
+      --accent-soft-light: #ccfbf1;
+      --accent-soft-dark: #134e4a;
+
+      --focus-light: #0f766e;
+      --focus-dark: #5eead4;
+
+      --bg-page: var(--bg-page-light);
+      --bg-surface: var(--bg-surface-light);
+      --bg-subtle: var(--bg-subtle-light);
+      --text-primary: var(--text-primary-light);
+      --text-secondary: var(--text-secondary-light);
+      --border-color: var(--border-light);
+      --accent: var(--accent-light);
+      --accent-soft: var(--accent-soft-light);
+      --focus-ring: var(--focus-light);
+
+      color-scheme: light dark;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg-page: var(--bg-page-dark);
+        --bg-surface: var(--bg-surface-dark);
+        --bg-subtle: var(--bg-subtle-dark);
+        --text-primary: var(--text-primary-dark);
+        --text-secondary: var(--text-secondary-dark);
+        --border-color: var(--border-dark);
+        --accent: var(--accent-dark);
+        --accent-soft: var(--accent-soft-dark);
+        --focus-ring: var(--focus-dark);
+      }
+    }
+
+    @supports (color: light-dark(white, black)) {
+      :root {
+        --bg-page: light-dark(var(--bg-page-light), var(--bg-page-dark));
+        --bg-surface: light-dark(var(--bg-surface-light), var(--bg-surface-dark));
+        --bg-subtle: light-dark(var(--bg-subtle-light), var(--bg-subtle-dark));
+        --text-primary: light-dark(var(--text-primary-light), var(--text-primary-dark));
+        --text-secondary: light-dark(var(--text-secondary-light), var(--text-secondary-dark));
+        --border-color: light-dark(var(--border-light), var(--border-dark));
+        --accent: light-dark(var(--accent-light), var(--accent-dark));
+        --accent-soft: light-dark(var(--accent-soft-light), var(--accent-soft-dark));
+        --focus-ring: light-dark(var(--focus-light), var(--focus-dark));
+      }
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      accent-color: var(--accent);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 1rem;
+      line-height: 1.7;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    :where(a:any-link, button, [tabindex="-1"]):focus-visible {
+      outline: 3px solid var(--focus-ring);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      z-index: 100;
+      padding: 0.75rem 1.25rem;
+      background-color: var(--accent);
+      color: var(--bg-surface);
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 0 0 8px 0;
+    }
+
+    .skip-link:focus {
+      left: 0;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 54rem;
+      margin-inline: auto;
+      padding-inline: 1.25rem;
+    }
+
+    .site-header {
+      background-color: var(--bg-surface);
+      border-bottom: 1px solid var(--border-color);
+      padding-block: 2.5rem 2rem;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 0.25rem 0.75rem;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      border-radius: 999px;
+      background-color: var(--accent-soft);
+      color: var(--accent);
+      margin-bottom: 0.75rem;
+    }
+
+    .site-header h1 {
+      margin: 0 0 0.5rem;
+      font-size: clamp(1.75rem, 4vw, 2.35rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .meta {
+      margin: 0;
+      color: var(--text-secondary);
+      font-size: 0.9375rem;
+    }
+
+    .layout {
+      padding-block: 2rem 4rem;
+    }
+
+    .toc {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .toc-title {
+      margin: 0 0 0.75rem;
+      font-size: 0.9375rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-secondary);
+    }
+
+    .toc ul {
+      margin: 0;
+      padding-left: 1.25rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 0.35rem 1.5rem;
+    }
+
+    .toc a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.9375rem;
+    }
+
+    .toc a:hover {
+      text-decoration: underline;
+    }
+
+    .policy-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: clamp(1.5rem, 3vw, 2.5rem);
+    }
+
+    section + section {
+      margin-top: 2.25rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--border-color);
+    }
+
+    h2 {
+      margin: 0 0 0.75rem;
+      font-size: 1.3125rem;
+      line-height: 1.35;
+      color: var(--text-primary);
+    }
+
+    h3 {
+      margin: 1.25rem 0 0.5rem;
+      font-size: 1.0625rem;
+      line-height: 1.4;
+      color: var(--text-primary);
+    }
+
+    p {
+      margin: 0 0 1rem;
+      color: var(--text-secondary);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 0.5rem 0 1rem;
+      padding-left: 1.35rem;
+      color: var(--text-secondary);
+    }
+
+    li {
+      margin-bottom: 0.45rem;
+    }
+
+    li strong {
+      color: var(--text-primary);
+    }
+
+    .callout {
+      background-color: var(--bg-subtle);
+      border-left: 4px solid var(--accent);
+      border-radius: 0 8px 8px 0;
+      padding: 1rem 1.25rem;
+      margin-block: 1rem;
+    }
+
+    .callout p {
+      margin: 0;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin-block: 1rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9375rem;
+      text-align: left;
+    }
+
+    caption {
+      text-align: left;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 0.5rem;
+    }
+
+    th,
+    td {
+      padding: 0.75rem 0.875rem;
+      border-bottom: 1px solid var(--border-color);
+      vertical-align: top;
+    }
+
+    th {
+      color: var(--text-primary);
+      font-weight: 600;
+      background-color: var(--bg-subtle);
+    }
+
+    td {
+      color: var(--text-secondary);
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.875em;
+      background-color: var(--bg-subtle);
+      padding: 0.15em 0.4em;
+      border-radius: 4px;
+      color: var(--text-primary);
+    }
+
+    .site-footer {
+      border-top: 1px solid var(--border-color);
+      padding-block: 1.75rem;
+      text-align: center;
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        color: #000000;
+      }
+
+      .skip-link,
+      .toc {
+        display: none;
+      }
+
+      .site-header,
+      .policy-card {
+        border: none;
+        padding-inline: 0;
+      }
+    }
+  </style>
 </head>
 <body>
-    <h1>Privacy Policy</h1>
+  <a href="#main-content" class="skip-link">Langsung ke konten utama</a>
 
-    <p>Last updated: December 29, 2026</p>
+  <header class="site-header">
+    <div class="container">
+      <span class="badge">Habition Life · Android App</span>
+      <h1>Kebijakan Privasi (Privacy Policy)</h1>
+      <p class="meta">
+        Berlaku untuk aplikasi <strong>Habition Life</strong> (<code>com.dewatriwijaya.habitionlife</code>)
+        &middot; Terakhir diperbarui: <time datetime="2026-12-29">29 Desember 2026</time>
+      </p>
+    </div>
+  </header>
 
-    <h2>1. Introduction</h2>
-    <p>
-        This Privacy Policy describes how our application
-        collects, uses, and protects user information.
-    </p>
+  <div class="container layout">
+    <nav class="toc" aria-label="Daftar Isi">
+      <p class="toc-title">Daftar Isi</p>
+      <ul>
+        <li><a href="#pendahuluan">1. Pendahuluan</a></li>
+        <li><a href="#data-dikumpulkan">2. Data yang Kami Kumpulkan</a></li>
+        <li><a href="#penggunaan-data">3. Cara Kami Menggunakan Data</a></li>
+        <li><a href="#izin-perangkat">4. Izin Perangkat (Permissions)</a></li>
+        <li><a href="#layanan-pihak-ketiga">5. Layanan Pihak Ketiga</a></li>
+        <li><a href="#keamanan-penyimpanan">6. Penyimpanan &amp; Keamanan Data</a></li>
+        <li><a href="#kontrol-penghapusan">7. Kontrol, Cadangan &amp; Penghapusan Data</a></li>
+        <li><a href="#privasi-anak">8. Privasi Anak</a></li>
+        <li><a href="#perubahan">9. Perubahan Kebijakan Privasi</a></li>
+        <li><a href="#kontak">10. Hubungi Kami</a></li>
+      </ul>
+    </nav>
 
-    <h2>2. Information We Collect</h2>
-    <p>
-        We may collect information provided by users
-        when using application features.
-    </p>
+    <main id="main-content" tabindex="-1">
+      <article class="policy-card">
+        <section id="pendahuluan">
+          <h2>1. Pendahuluan</h2>
+          <p>
+            Selamat datang di <strong>Habition Life</strong>. Kami menghargai privasi Anda dan berkomitmen untuk
+            melindungi informasi pribadi yang Anda percayakan saat menggunakan aplikasi Android kami. Kebijakan Privasi
+            ini menjelaskan jenis data yang dikumpulkan atau disimpan, bagaimana data tersebut digunakan, izin perangkat
+            yang dibutuhkan, serta kendali penuh yang Anda miliki atas data Anda.
+          </p>
+          <p>
+            Dengan mengunduh, memasang, atau menggunakan Habition Life, Anda menyetujui praktik pengelolaan data yang
+            dijelaskan dalam Kebijakan Privasi ini.
+          </p>
+        </section>
 
-    <h2>3. Use of Information</h2>
-    <p>
-        Information is used to provide and improve
-        application functionality.
-    </p>
+        <section id="data-dikumpulkan">
+          <h2>2. Data yang Kami Kumpulkan</h2>
+          <p>
+            Sebagian besar data produktivitas dan kehidupan pribadi Anda disimpan <strong>secara lokal di perangkat Anda</strong>
+            untuk mendukung fitur utama aplikasi:
+          </p>
 
-    <h2>4. Third-Party Services</h2>
-    <p>
-        The application may use third-party services
-        to support its functionality.
-    </p>
+          <h3>2.1 Data yang Anda Masukkan di Dalam Aplikasi</h3>
+          <ul>
+            <li>
+              <strong>Tracker Kebiasaan &amp; Streak (Habits):</strong> Nama kebiasaan, deskripsi, kategori aktivitas
+              (seperti Kesehatan, Ibadah, Olahraga, Pekerjaan, Sosial, Meditasi, dan Membaca), area kehidupan
+              (<em>Wheel of Life</em>), jadwal pengingat, status check-in (Selesai/Dilewati beserta alasannya), serta
+              riwayat pencapaian <em>streak</em>.
+            </li>
+            <li>
+              <strong>Impian &amp; Visualisasi Terbimbing (Dreams):</strong> Judul impian, deskripsi, kategori, target
+              tanggal pencapaian, gambar/foto papan visi yang Anda pilih dari galeri, serta catatan jurnal refleksi
+              pasca-visualisasi.
+            </li>
+            <li>
+              <strong>Keuangan &amp; Perencanaan Anggaran (Finance &amp; Budgeting):</strong> Catatan transaksi pemasukan
+              dan pengeluaran (judul, nominal, kategori, tanggal, catatan opsional), informasi penghasilan bulanan, serta
+              rencana alokasi anggaran (seperti metode 50/30/20, 60/30/10, Zero-Based Budgeting, 80/20, atau kustom).
+            </li>
+            <li>
+              <strong>Catatan &amp; Tugas Harian (Quick Notes):</strong> Judul, isi catatan, dan stempel waktu pembuatan.
+            </li>
+            <li>
+              <strong>Evaluasi &amp; Refleksi Berkala (Review):</strong> Ringkasan metrik aktivitas mingguan, bulanan,
+              dan tahunan serta Skor Keseimbangan Hidup (<em>Life Score</em>) yang dihitung dari data Anda.
+            </li>
+            <li>
+              <strong>Preferensi Aplikasi:</strong> Pengaturan tema (Gelap/Terang), preferensi tampilan saldo, status
+              kunci biometrik, dan pengaturan pengingat.
+            </li>
+          </ul>
 
-    <h2>5. Data Security</h2>
-    <p>
-        We take reasonable measures to protect user data.
-    </p>
+          <h3>2.2 Data Akun (Opsional — Google Sign-In)</h3>
+          <p>
+            Jika Anda memilih untuk masuk menggunakan fitur <strong>Google Sign-In</strong>, kami menerima informasi
+            profil dasar dari akun Google Anda (seperti nama tampilan, alamat email, dan URL foto profil) melalui
+            Firebase Authentication untuk keperluan identitas profil pengguna.
+          </p>
 
-    <h2>6. Data Deletion</h2>
-    <p>
-        Users can request deletion of their personal
-        data by contacting us.
-    </p>
+          <h3>2.3 Data Diagnostik &amp; Penggunaan Otomatis</h3>
+          <p>
+            Untuk menjaga stabilitas dan meningkatkan kualitas aplikasi, layanan analitik dan pelaporan kerusakan
+            dapat mengumpulkan informasi teknis secara otomatis, seperti model perangkat, versi sistem operasi Android,
+            versi aplikasi, catatan aktivitas fitur secara agregat, serta laporan <em>crash</em> (<em>stack trace</em>).
+          </p>
+        </section>
 
-    <h2>7. Contact Us</h2>
-    <p>Email: your-email@example.com</p>
+        <section id="penggunaan-data">
+          <h2>3. Cara Kami Menggunakan Data</h2>
+          <p>Kami menggunakan data tersebut semata-mata untuk:</p>
+          <ul>
+            <li>Menjalankan seluruh fitur inti aplikasi (kebiasaan, impian, keuangan, catatan, evaluasi, dan widget layar utama).</li>
+            <li>Mengirimkan pengingat waktu kebiasaan lokal sesuai jadwal yang Anda tetapkan.</li>
+            <li>Menghitung statistik progres harian, arus kas, dan Skor Keseimbangan Hidup Anda.</li>
+            <li>Mengamankan akses aplikasi menggunakan kunci biometrik dan enkripsi penyimpanan lokal.</li>
+            <li>Menyediakan fitur cadangan (ekspor) dan pemulihan (impor) data ke/dari file <code>.json</code>.</li>
+            <li>Mendeteksi, mendiagnosis, dan memperbaiki <em>bug</em> atau kerusakan aplikasi (melalui Crashlytics).</li>
+            <li>Memahami pola penggunaan secara agregat guna menyempurnakan pengalaman pengguna (melalui Analytics).</li>
+          </ul>
+          <div class="callout">
+            <p>
+              <strong>Kami tidak menjual, menyewakan, atau memperdagangkan</strong> data pribadi, catatan keuangan,
+              kebiasaan, maupun jurnal refleksi Anda kepada pihak ketiga untuk keperluan iklan atau pemasaran.
+            </p>
+          </div>
+        </section>
+
+        <section id="izin-perangkat">
+          <h2>4. Izin Perangkat (Permissions)</h2>
+          <p>Habition Life hanya meminta izin perangkat yang relevan dengan fitur yang Anda gunakan:</p>
+          <div class="table-wrap">
+            <table>
+              <caption>Daftar Izin Perangkat dan Tujuannya</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Izin / Kemampuan</th>
+                  <th scope="col">Tujuan Penggunaan</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Notifikasi &amp; Alarm Terjadwal</strong></td>
+                  <td>Menampilkan pengingat kebiasaan harian (<em>Habit Alarm Scheduler</em>) sesuai jam yang Anda atur.</td>
+                </tr>
+                <tr>
+                  <td><strong>Galeri / Foto &amp; Penyimpanan</strong></td>
+                  <td>Memilih foto inspiratif untuk Papan Visi Impian serta menyimpan atau membaca file cadangan data (<code>.json</code>).</td>
+                </tr>
+                <tr>
+                  <td><strong>Biometrik (Sidik Jari / Face Unlock)</strong></td>
+                  <td>Mengunci dan membuka akses aplikasi jika Anda mengaktifkan fitur Kunci Aplikasi Biometrik. Data biometrik diproses sepenuhnya oleh sistem Android dan tidak pernah disimpan oleh aplikasi.</td>
+                </tr>
+                <tr>
+                  <td><strong>Akses Internet</strong></td>
+                  <td>Mendukung autentikasi Google Sign-In, sinkronisasi layanan Firebase, serta pengiriman laporan diagnostik dan analitik.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="layanan-pihak-ketiga">
+          <h2>5. Layanan Pihak Ketiga</h2>
+          <p>
+            Habition Life memanfaatkan layanan dari Google Firebase dan Google Play Services untuk mendukung autentikasi,
+            basis data, analitik, dan keandalan aplikasi:
+          </p>
+          <ul>
+            <li><strong>Google Play Services &amp; Google Sign-In</strong></li>
+            <li><strong>Firebase Authentication</strong> (autentikasi akun pengguna)</li>
+            <li><strong>Firebase Realtime Database</strong> (layanan basis data cloud)</li>
+            <li><strong>Firebase Analytics</strong> (analitik penggunaan aplikasi)</li>
+            <li><strong>Firebase Crashlytics</strong> (pelaporan error dan stabilitas aplikasi)</li>
+          </ul>
+          <p>
+            Penggunaan layanan tersebut tunduk pada kebijakan privasi penyedia layanan terkait:
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Kebijakan Privasi Google</a>
+            dan
+            <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Privasi &amp; Keamanan Firebase</a>.
+          </p>
+        </section>
+
+        <section id="keamanan-penyimpanan">
+          <h2>6. Penyimpanan &amp; Keamanan Data</h2>
+          <p>
+            Kami menerapkan langkah-langkah pengamanan teknis yang wajar untuk melindungi informasi Anda:
+          </p>
+          <ul>
+            <li>
+              <strong>Penyimpanan Lokal Terenkripsi:</strong> Data aplikasi disimpan di perangkat menggunakan basis data
+              lokal (Room &amp; DataStore Preferences) serta mekanisme penyimpanan terenkripsi (<em>Encrypted Storage</em>
+              dan <em>Android KeyStore</em>) untuk informasi sensitif.
+            </li>
+            <li>
+              <strong>Kunci Aplikasi Biometrik:</strong> Anda dapat mengaktifkan penguncian biometrik di menu Profil untuk
+              mencegah akses tidak sah ke data kebiasaan maupun catatan keuangan Anda.
+            </li>
+            <li>
+              <strong>Transmisi Aman:</strong> Komunikasi jaringan dengan layanan Google/Firebase dilindungi menggunakan
+              enkripsi HTTPS/TLS.
+            </li>
+          </ul>
+        </section>
+
+        <section id="kontrol-penghapusan">
+          <h2>7. Kontrol, Cadangan &amp; Penghapusan Data</h2>
+          <p>Anda memiliki kendali penuh atas data yang tersimpan di Habition Life:</p>
+          <ul>
+            <li>
+              <strong>Cadangkan &amp; Pulihkan (Backup &amp; Restore):</strong> Anda dapat mengekspor seluruh data Anda
+              (kebiasaan, impian, transaksi keuangan, catatan) ke dalam file format <code>.json</code> di penyimpanan
+              perangkat Anda dan memulihkannya kapan saja.
+            </li>
+            <li>
+              <strong>Hapus Data Lokal (Reset Data):</strong> Anda dapat menghapus seluruh database lokal langsung dari
+              dalam aplikasi melalui menu <strong>Profil &rarr; Hapus Database (Reset Data)</strong>, atau dengan
+              menghapus data aplikasi melalui pengaturan Android / menghapus instalasi aplikasi.
+            </li>
+            <li>
+              <strong>Permintaan Penghapusan Data Akun / Cloud:</strong> Jika Anda menggunakan Google Sign-In dan ingin
+              meminta penghapusan data akun yang terkait dengan layanan cloud kami, silakan hubungi kami melalui alamat
+              email di bawah ini. Kami akan memproses permintaan Anda dalam waktu yang wajar.
+            </li>
+          </ul>
+        </section>
+
+        <section id="privasi-anak">
+          <h2>8. Privasi Anak</h2>
+          <p>
+            Habition Life tidak ditujukan untuk anak-anak di bawah usia 13 tahun (atau batas usia minimum yang berlaku
+            di wilayah hukum Anda). Kami tidak secara sengaja mengumpulkan informasi pribadi dari anak-anak. Jika Anda
+            adalah orang tua atau wali dan mengetahui bahwa anak Anda telah memberikan informasi pribadi kepada kami,
+            silakan hubungi kami agar kami dapat segera menghapus informasi tersebut.
+          </p>
+        </section>
+
+        <section id="perubahan">
+          <h2>9. Perubahan Kebijakan Privasi</h2>
+          <p>
+            Kami dapat memperbarui Kebijakan Privasi ini dari waktu ke waktu seiring penambahan fitur atau perubahan
+            ketentuan hukum yang berlaku. Setiap perubahan akan ditampilkan pada halaman ini dengan tanggal
+            <strong>Terakhir diperbarui</strong> yang baru. Kami menganjurkan Anda untuk meninjau halaman ini secara berkala.
+          </p>
+        </section>
+
+        <section id="kontak">
+          <h2>10. Hubungi Kami</h2>
+          <p>
+            Jika Anda memiliki pertanyaan, masukan, atau permintaan terkait Kebijakan Privasi maupun penghapusan data,
+            silakan hubungi kami melalui:
+          </p>
+          <ul>
+            <li><strong>Pengembang:</strong> Habition Life (Dewa Tri Wijaya)</li>
+            <li><strong>Email:</strong> <a href="mailto:your-email@example.com">your-email@example.com</a></li>
+          </ul>
+        </section>
+      </article>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Habition Life. Seluruh hak cipta dilindungi undang-undang.</p>
+    </div>
+  </footer>
 </body>
 </html>
